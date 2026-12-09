@@ -14,12 +14,12 @@ const AdminToolbar = ({ isOpen, toggleSidebar }) => {
   const location = useLocation();
 
   const menuItems = [
-    { to: "../admin", label: "Главная", icon: Icons.home },
-    { to: "create-card", label: "Создать статью", icon: Icons.create },
-    { to: "drafts", label: "Черновики", icon: Icons.drafts },
-    { to: "edit-cards", label: "Карточки", icon: Icons.cards },
-    { to: "edit-article", label: "Редактировать", icon: Icons.edit },
-    { to: "articles", label: "Аналитика", icon: Icons.chart },
+    { to: "../admin", label: "Dashboard", icon: Icons.home },
+    { to: "create-card", label: "Create Article", icon: Icons.create },
+    { to: "drafts", label: "Drafts", icon: Icons.drafts },
+    { to: "edit-cards", label: "Cards", icon: Icons.cards },
+    { to: "edit-article", label: "Edit Articles", icon: Icons.edit },
+    { to: "articles", label: "Analytics", icon: Icons.chart },
   ];
 
   const isActive = (path) => {
@@ -94,7 +94,7 @@ const AdminToolbar = ({ isOpen, toggleSidebar }) => {
             href="/"
             target='_blank'
             rel="noreferrer"
-            title="Открыть блог"
+            title="Open blog"
             className={`
                 flex items-center rounded-lg border border-slate-200 dark:border-slate-600 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:mouse:bg-slate-700 transition-all
                 ${isOpen ? 'justify-center w-full p-2 text-sm' : 'justify-center w-full p-2 bg-slate-50 dark:bg-slate-800'}
@@ -102,7 +102,7 @@ const AdminToolbar = ({ isOpen, toggleSidebar }) => {
           >
             {isOpen ? (
               <>
-                Перейти в блог
+                Go to Blog
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-4 h-4 ml-2"><path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" /></svg>
               </>
             ) : (

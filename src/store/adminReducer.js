@@ -14,7 +14,7 @@ const defaultState = {
 
 export const adminReducer = (state = defaultState, action) => {
   switch (action.type) {
-    // для карточки
+    // for card
     case types.STATUS_CREATING_CARD: {
       return { ...state, statusCreatingCard: action.payload };
     }
@@ -22,7 +22,7 @@ export const adminReducer = (state = defaultState, action) => {
       return { ...state, id: action.payload };
     //
 
-    // для статьи
+    // for article
     case types.ADD_PREVIEW_CONTENT_AN_ARTICLE:
       return { ...state, creatingArticle: { ...state.creatingArticle, previewElements: [...state.creatingArticle.previewElements, action.payload] } };
     case types.DELETE_PREVIEW_CONTENT_FROM_ARTICLE: {
@@ -77,13 +77,13 @@ export const adminReducer = (state = defaultState, action) => {
     case types.SET_CONTENT: {
       return { ...state, creatingArticle: { ...state.creatingArticle, previewElements: action.payload } };
     }
-    // обнуляем все от прошлой статьи. //
+    // reset everything from previous article //
     case types.RESET_COMPONENT_TO_ARTICLE:
       return { ...state, creatingArticle: { ...state.creatingArticle, elements: [], IdElement: 0 } };
     case types.RESET_PREVIEW_CONTENT_AN_ARTICLE:
       return { ...state, creatingArticle: { ...state.creatingArticle, previewElements: [] } }
 
-    // для просмотра всех карт и статьи
+    // for viewing all cards and articles
     case types.GET_ALL_CARDS:
       return { ...state, raportsArticles: { ...state.raportsArticles, cards: [...action.payload] } };
     case types.GET_ALL_ARTICLES:

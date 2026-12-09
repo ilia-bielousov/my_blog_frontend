@@ -8,7 +8,7 @@ const PlaceholderIcon = () => (
   </svg>
 );
 
-export default function Card({ choose, name, description, image, pseudoName, date = "Сегодня" }) {
+export default function Card({ choose, name, description, image, pseudoName, date = "Today" }) {
   const [imgSrc, setImgSrc] = useState(null);
   const [loading, setLoading] = useState(true);
 
@@ -53,14 +53,14 @@ export default function Card({ choose, name, description, image, pseudoName, dat
 
         <div className="flex flex-col flex-1 p-5">
           <h2 className="text-xl font-bold text-slate-900 dark:text-white mb-3 line-clamp-2 leading-tight group-mouse:text-blue-600 transition-colors">
-            {name || "Без названия"}
+            {name || "Untitled"}
           </h2>
           <p className="text-sm text-slate-600 dark:text-slate-400 line-clamp-3 mb-4 flex-1">
             {description}
           </p>
           <div className="mt-4 pt-4 border-t border-slate-100 dark:border-slate-700 flex justify-between items-center">
             <span className="text-blue-600 text-sm font-bold flex items-center gap-1 group-mouse:no-underline">
-              Читать далее &rarr;
+              Read more &rarr;
             </span>
           </div>
         </div>

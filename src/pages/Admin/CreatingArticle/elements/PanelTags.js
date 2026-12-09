@@ -2,18 +2,18 @@ import { useDispatch } from 'react-redux';
 import { addCurrentTagButton, setStatusClickPanelTags } from '../../../../store/adminActions';
 
 const tagsRender = [
-  { title: 'Заголовок H1', dataTag: 'h1', label: 'H1', desc: 'Заголовок статьи' },
-  { title: 'Заголовок H2', dataTag: 'h2', label: 'H2', desc: 'Секция' },
-  { title: 'Заголовок H3', dataTag: 'h3', label: 'H3', desc: 'Заголовок 3 уровня' },
-  { title: 'Параграф', dataTag: 'p', icon: 'paragraph', desc: 'Основной текст' },
-  { title: 'Список', dataTag: 'ul', icon: 'list', desc: 'Маркированный список' },
-  { title: 'Цитата', dataTag: 'blockquote', icon: 'quote', desc: 'Выделить мысль' },
-  { title: 'Инфо-блок', dataTag: 'alert', icon: 'alert', desc: 'Предупреждение/Совет' },
-  { title: 'Картинка', dataTag: 'img', icon: 'image', desc: 'Изображение' },
-  { title: 'Видео', dataTag: 'iframe', icon: 'video', desc: 'YouTube Video' },
-  { title: 'Код', dataTag: 'code', icon: 'code', desc: 'Snippet кода' },
-  { title: 'Разделитель', dataTag: 'hr', icon: 'minus', desc: 'Линия' },
-  { title: 'Кнопка', dataTag: 'btn', icon: 'link', desc: 'Ссылка-действие' },
+  { title: 'Heading H1', dataTag: 'h1', label: 'H1', desc: 'Article Title' },
+  { title: 'Heading H2', dataTag: 'h2', label: 'H2', desc: 'Section' },
+  { title: 'Heading H3', dataTag: 'h3', label: 'H3', desc: 'Level 3 Heading' },
+  { title: 'Paragraph', dataTag: 'p', icon: 'paragraph', desc: 'Main text' },
+  { title: 'List', dataTag: 'ul', icon: 'list', desc: 'Bulleted list' },
+  { title: 'Quote', dataTag: 'blockquote', icon: 'quote', desc: 'Highlight a thought' },
+  { title: 'Info Block', dataTag: 'alert', icon: 'alert', desc: 'Warning/Tip' },
+  { title: 'Image', dataTag: 'img', icon: 'image', desc: 'Picture' },
+  { title: 'Video', dataTag: 'iframe', icon: 'video', desc: 'YouTube Video' },
+  { title: 'Code', dataTag: 'code', icon: 'code', desc: 'Code snippet' },
+  { title: 'Divider', dataTag: 'hr', icon: 'minus', desc: 'Horizontal line' },
+  { title: 'Button', dataTag: 'btn', icon: 'link', desc: 'Action link' },
 ];
 
 const Icons = {
@@ -40,8 +40,8 @@ const PanelTags = ({ setModalActive }) => {
     <div className="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm p-4 flex flex-col gap-4">
 
       <div className="pb-4 border-b border-slate-100 dark:border-slate-700">
-        <h3 className="font-bold text-slate-900 dark:text-white">Инструменты</h3>
-        <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">Перетащите элемент в редактор</p>
+        <h3 className="font-bold text-slate-900 dark:text-white">Tools</h3>
+        <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">Drag an element to the editor</p>
       </div>
 
       <div className="grid grid-cols-2 gap-3">

@@ -20,7 +20,7 @@ const Client404 = () => {
         </h1>
 
         <p className="text-xl text-slate-600 dark:text-slate-400 mb-8 max-w-md mx-auto">
-          Упс! Похоже, вы заблудились. Этой страницы не существует или она была удалена.
+          Oops! Looks like you're lost. This page doesn't exist or has been removed.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -28,14 +28,14 @@ const Client404 = () => {
             onClick={() => navigate(-1)}
             className="px-6 py-3 rounded-lg border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 font-bold mouse:bg-slate-50 dark:mouse:bg-slate-800 transition-colors"
           >
-            Вернуться назад
+            Go Back
           </button>
 
           <button
             onClick={() => navigate('/')}
             className="px-6 py-3 rounded-lg bg-blue-600 text-white font-bold mouse:bg-blue-700 shadow-lg shadow-blue-600/20 transition-transform active:scale-95"
           >
-            На главную
+            Go Home
           </button>
         </div>
 

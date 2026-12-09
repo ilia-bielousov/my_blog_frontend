@@ -12,7 +12,7 @@ const InputCategoryCard = ({ setData, errors, choose }) => {
   return (
     <>
       <label className="block mb-2 text-xl">
-        Вам необходимо выбрать секцию, для какого раздела будет написана статья.
+        Please select the section for which the article will be written.
       </label>
       <input
         className="mr-1"
@@ -26,7 +26,7 @@ const InputCategoryCard = ({ setData, errors, choose }) => {
       <label
         className="mr-3 text-lg"
         htmlFor="programming">
-        Программирование
+        Programming
       </label>
       <input
         className="mr-1"
@@ -40,7 +40,7 @@ const InputCategoryCard = ({ setData, errors, choose }) => {
       <label
         className="mr-3 text-lg"
         htmlFor="projects">
-        Проекты
+        Projects
       </label>
       <input
         className="mr-1"
@@ -53,10 +53,10 @@ const InputCategoryCard = ({ setData, errors, choose }) => {
       <label
         className="mb-3 text-lg"
         htmlFor="modeling">
-        Моделирование
+        Modeling
       </label>
       <br />
-      {errors.choose === 'no-choose' ? <div className="text-rose-500">выберите раздел</div> : null}
+      {errors.choose === 'no-choose' ? <div className="text-rose-500">please select a section</div> : null}
     </>
   )
 }

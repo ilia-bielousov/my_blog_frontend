@@ -100,11 +100,11 @@ const NewTag = (props) => {
   };
 
   const placeholders = {
-    h1: "Заголовок 1 уровня",
-    h2: "Заголовок 2 уровня",
-    h3: "Заголовок 3 уровня",
-    p: "Начните писать текст...",
-    iframe: "Вставьте <iframe src=...></iframe>",
+    h1: "Heading 1",
+    h2: "Heading 2",
+    h3: "Heading 3",
+    p: "Start typing text...",
+    iframe: "Paste <iframe src=...></iframe>",
   };
 
   const renderTextBlock = () => {
@@ -137,7 +137,7 @@ const NewTag = (props) => {
             <input
               type="text"
               className="w-full bg-transparent font-semibold text-slate-800 dark:text-slate-200 text-lg mb-2 outline-none placeholder:text-slate-400 placeholder:font-normal"
-              placeholder="Заголовок списка (например: Ингредиенты:)"
+              placeholder="List title (e.g., Ingredients:)"
               value={localDescription}
               onChange={(e) => setLocalDescription(e.target.value)}
               onBlur={(e) => handleUpdate('description', e.target.value)}
@@ -151,7 +151,7 @@ const NewTag = (props) => {
                     type="text"
                     className="w-full bg-transparent outline-none border-b border-transparent focus:border-slate-200"
                     value={item}
-                    placeholder="Элемент списка"
+                    placeholder="List item"
                     onChange={(e) => updateListItem(index, e.target.value)}
                     onBlur={saveList}
                     onKeyDown={(e) => handleKeyDownList(e, index)}
@@ -160,7 +160,7 @@ const NewTag = (props) => {
               ))}
             </ul>
             <p className="text-xs text-slate-400 dark:text-slate-500 mt-2 pl-4">
-              Enter — новый пункт, Backspace — удалить пустой
+              Enter — new item, Backspace — delete empty item
             </p>
           </div>
         )
@@ -174,7 +174,7 @@ const NewTag = (props) => {
               value={localText}
               onChange={(e) => setLocalText(e.target.value)}
               onBlur={(e) => handleUpdate('text', e.target.value)}
-              placeholder="Текст кнопки"
+              placeholder="Button text"
               className="w-full p-2 border border-slate-300 rounded mb-2"
             />
             <input
@@ -182,7 +182,7 @@ const NewTag = (props) => {
               value={localUrl}
               onChange={(e) => setLocalUrl(e.target.value)}
               onBlur={(e) => handleUpdate('url', e.target.value)}
-              placeholder="Ссылка для кнопки"
+              placeholder="Button URL"
               className="w-full p-2 border border-slate-300 rounded"
             />
           </div>
@@ -209,7 +209,7 @@ const NewTag = (props) => {
               return item;
             });
             dispatch(updateReviewContentAnArticle(updatedContent));
-          } catch (err) { console.error('Ошибка загрузки', err); }
+          } catch (err) { console.error('Upload error', err); }
         }
 
         return (
@@ -218,7 +218,7 @@ const NewTag = (props) => {
               <div className="group relative flex flex-col items-center justify-center w-full h-48 border-2 border-dashed border-slate-300 dark:border-slate-600 rounded-xl hover:border-blue-500 bg-slate-50 dark:bg-slate-900 transition-colors">
                 <div className="flex flex-col items-center pointer-events-none">
                   <img src={picture} alt="upload" className="w-8 h-8 mb-2 opacity-50" />
-                  <p className="text-sm text-slate-500">Нажмите чтобы загрузить фото</p>
+                  <p className="text-sm text-slate-500">Click to upload photo</p>
                 </div>
                 <input
                   type="file"
@@ -229,7 +229,7 @@ const NewTag = (props) => {
                 />
                 {file && (
                   <button onClick={sendImage} className="absolute bottom-4 z-20 px-4 py-1 bg-blue-600 text-white text-sm rounded hover:bg-blue-700">
-                    Загрузить {file.name.slice(0, 10)}...
+                    Upload {file.name.slice(0, 10)}...
                   </button>
                 )}
               </div>
@@ -238,7 +238,7 @@ const NewTag = (props) => {
                 <img src={sourceImg} alt="uploaded" className="max-h-[500px] w-auto h-auto rounded-lg shadow mx-auto" />
                 <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center rounded-lg">
                   <label className="cursor-pointer px-3 py-2 bg-white text-slate-900 text-sm font-bold rounded hover:bg-slate-100">
-                    Заменить
+                    Replace
                     <input type="file" className="hidden" onChange={e => { setFile(e.target.files[0]); setSourceImg(null); }} />
                   </label>
                 </div>
@@ -265,7 +265,7 @@ const NewTag = (props) => {
                 value={localCode}
                 onChange={(e) => setLocalCode(e.target.value)}
                 onBlur={(e) => handleUpdate('code', e.target.value)}
-                placeholder="// Код..."
+                placeholder="// Code..."
                 className="w-full min-h-[100px] p-3 bg-slate-800 text-slate-200 font-mono text-sm outline-none resize-y border-none block"
                 spellCheck="false"
               />

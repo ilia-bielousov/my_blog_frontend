@@ -1,13 +1,13 @@
 import * as types from './adminActionTypes.js';
 
-// для создания карточки
+// for card creation
 // export const inputChooseCard = (payload) => ({ type: types.INPUT_CHOOSE_CARD, payload });
 // export const inputNameDescriptionCard = (payload) => ({ type: types.INPUT_NAME_DESCRIPTION_CARD, payload });
 export const statusCreatingCard = (payload) => ({ type: types.STATUS_CREATING_CARD, payload });
 export const setResponceId = (payload) => ({ type: types.SET_RESPONCE_ID, payload });
 // ////////////////////////////////////////////
 
-// для самой статьи
+// for article
 export const deletePreviewContentFromArticle = (payload) => ({ type: types.DELETE_PREVIEW_CONTENT_FROM_ARTICLE, payload }); // +
 export const addPreviewContentAnArticle = (payload) => ({ type: types.ADD_PREVIEW_CONTENT_AN_ARTICLE, payload }); // +
 export const addCurrentTagButton = (payload) => ({ type: types.CURRENT_TAG_BUTTON, payload });
@@ -23,12 +23,12 @@ export const afterAddedToReviewContentArticle = (payload) => ({ type: types.AFTE
 export const setContent = (payload) => ({ type: types.SET_CONTENT, payload });
 // ////////////////////////////////////////////
 
-//для обновления от прошлой статьи
+// for resetting from previous article
 export const resetComponentToArticle = () => ({ type: types.RESET_COMPONENT_TO_ARTICLE }); // +
 export const resetPreviewContentAnArticle = () => ({ type: types.RESET_PREVIEW_CONTENT_AN_ARTICLE }); // +
 // ////////////////////////////////////////////
 
-// для всех статьи
+// for all articles
 export const getAllCards = (payload) => ({ type: types.GET_ALL_CARDS, payload });
 export const getAllArticles = (payload) => ({ type: types.GET_ALL_ARTICLES, payload });
 // ////////////////////////////////////////////

@@ -56,11 +56,11 @@ const PageForCards = () => {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" />
               </svg>
             </div>
-            <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-2">Что-то пошло не так</h3>
-            <p className="text-sm text-slate-500 dark:text-slate-400 mb-6">Не удалось загрузить данные.</p>
+            <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-2">Something went wrong</h3>
+            <p className="text-sm text-slate-500 dark:text-slate-400 mb-6">Failed to load data.</p>
             <div className="flex flex-col gap-3 w-full">
-              <button onClick={() => window.location.reload()} className="w-full rounded-lg bg-red-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm mouse:bg-red-500 transition-colors">Обновить страницу</button>
-              <button onClick={() => path === '' ? window.location.reload() : navigate(-1)} className="w-full rounded-lg bg-white dark:bg-slate-700 px-4 py-2.5 text-sm font-semibold text-slate-900 dark:text-slate-200 shadow-sm ring-1 ring-inset ring-slate-300 dark:ring-slate-600 mouse:bg-slate-50 dark:mouse:bg-slate-600 transition-colors">Вернуться назад</button>
+              <button onClick={() => window.location.reload()} className="w-full rounded-lg bg-red-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm mouse:bg-red-500 transition-colors">Reload Page</button>
+              <button onClick={() => path === '' ? window.location.reload() : navigate(-1)} className="w-full rounded-lg bg-white dark:bg-slate-700 px-4 py-2.5 text-sm font-semibold text-slate-900 dark:text-slate-200 shadow-sm ring-1 ring-inset ring-slate-300 dark:ring-slate-600 mouse:bg-slate-50 dark:mouse:bg-slate-600 transition-colors">Go Back</button>
             </div>
           </div>
         </Modal>

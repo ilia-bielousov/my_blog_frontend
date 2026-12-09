@@ -6,12 +6,12 @@ const Admin404 = () => {
       <div className="flex flex-col items-center justify-center gap-2 px-24">
         <span className="text-8xl font-medium mb-4">404</span>
         <span className="text-xl font-bold">
-          Такой страницы не существует.
+          This page does not exist.
         </span>
         <Link
           className="border p-3 hover:bg-slate-100 active:bg-slate-200 transition"
           to='/admin'>
-          Нажми здесь, чтобы перейти на главную админ панель.
+          Click here to go to the main admin dashboard.
         </Link>
       </div>
     </main>

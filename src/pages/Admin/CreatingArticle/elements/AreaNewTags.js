@@ -122,7 +122,7 @@ const AreaNewTags = () => {
             <button
               onClick={() => deleteElement(item.id)}
               className="shrink-0 p-2 opacity-0 group-hover:opacity-100 transition-all text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-lg absolute -right-10 top-2 lg:static"
-              title="Удалить блок"
+              title="Delete block"
             >
               <img src={cross} alt="delete" className="w-5 h-5" />
             </button>
@@ -132,7 +132,7 @@ const AreaNewTags = () => {
 
       {elements.length === 0 && (
         <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none opacity-40">
-          <p className="text-slate-400 font-medium">Перетащите элементы сюда</p>
+          <p className="text-slate-400 font-medium">Drag elements here</p>
         </div>
       )}
     </div>

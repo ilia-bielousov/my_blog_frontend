@@ -6,9 +6,9 @@ import { fetchForAllArticle } from '../../store/asyncAction/articlesAdmin';
 import PageHeader from '../../components/PageHeader';
 
 const categories = [
-  { name: 'Программирование', block: 'programming', color: 'text-blue-600 dark:text-blue-400', bg: 'bg-blue-50 dark:bg-blue-900/20' },
-  { name: 'Пет-проекты', block: 'projects', color: 'text-purple-600 dark:text-purple-400', bg: 'bg-purple-50 dark:bg-purple-900/20' },
-  { name: '3D Моделирование', block: 'modeling', color: 'text-orange-600 dark:text-orange-400', bg: 'bg-orange-50 dark:bg-orange-900/20' },
+  { name: 'Programming', block: 'programming', color: 'text-blue-600 dark:text-blue-400', bg: 'bg-blue-50 dark:bg-blue-900/20' },
+  { name: 'Pet Projects', block: 'projects', color: 'text-purple-600 dark:text-purple-400', bg: 'bg-purple-50 dark:bg-purple-900/20' },
+  { name: '3D Modeling', block: 'modeling', color: 'text-orange-600 dark:text-orange-400', bg: 'bg-orange-50 dark:bg-orange-900/20' },
 ];
 
 const AdminArticles = () => {
@@ -23,7 +23,7 @@ const AdminArticles = () => {
   }, [dispatch]);
 
   if (!token) {
-    alert('У вас нет доступа к просмотру статистики.')
+    alert('You do not have permission to view statistics.')
     return <Navigate to='/' />
   }
 
@@ -69,7 +69,7 @@ const AdminArticles = () => {
 
                 <div className="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-700/50">
                   <span className="text-xs font-semibold uppercase text-slate-400 tracking-wider">
-                    Просмотры
+                    Views
                   </span>
                   <div className="flex items-center gap-2 text-slate-700 dark:text-slate-200">
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5 text-blue-500">
@@ -92,8 +92,8 @@ const AdminArticles = () => {
   return (
     <div className="w-full max-w-[1600px] mx-auto">
       <PageHeader
-        title="Аналитика контента"
-        description="Статистика просмотров ваших публикаций по категориям."
+        title="Content Analytics"
+        description="View statistics for your publications by category."
       />
 
       <div className="pb-10">

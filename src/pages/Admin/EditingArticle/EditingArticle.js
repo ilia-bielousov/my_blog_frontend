@@ -97,13 +97,13 @@ const EditingArticle = () => {
       if (currentId) {
         window.open(`/admin/preview/${currentId}`, '_blank');
       } else {
-        console.error("Не удалось получить ID превью от сервера");
-        alert("Ошибка: сервер не вернул ID превью");
+        console.error("Failed to get preview ID from server");
+        alert("Error: server did not return preview ID");
       }
 
     } catch (e) {
       console.error(e);
-      alert("Ошибка создания превью. Проверьте консоль.");
+      alert("Error creating preview. Check the console.");
     }
   }
 
@@ -115,7 +115,7 @@ const EditingArticle = () => {
       try {
         await axios.delete(`${process.env.REACT_APP_API_URL}admin/preview/${idPreview}`);
         setIdPreview(null);
-      } catch (e) { console.error("Ошибка удаления превью:", e); }
+      } catch (e) { console.error("Error deleting preview:", e); }
     }
 
     const contentToSend = updateClassName();
@@ -167,9 +167,9 @@ const EditingArticle = () => {
       <div className="w-16 h-16 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center mb-4 text-green-600 dark:text-green-400">
         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-8 h-8"><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
       </div>
-      <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">Сохранено!</h3>
+      <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">Saved!</h3>
       <button onClick={() => setModalActive({ open: false, error: false, loading: false })} className="px-6 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-medium transition-colors">
-        Продолжить работу
+        Continue working
       </button>
     </div>
   );
@@ -179,44 +179,44 @@ const EditingArticle = () => {
       <div className="w-16 h-16 bg-red-100 dark:bg-red-900/30 rounded-full flex items-center justify-center mb-4 text-red-600 dark:text-red-400">
         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-8 h-8"><path strokeLinecap="round" strokeLinejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" /></svg>
       </div>
-      <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">Ошибка</h3>
-      <p className="mb-4 text-center text-slate-500">Не удалось сохранить изменения.</p>
-      <button onClick={() => setModalActive({ open: false })} className="px-6 py-2 bg-slate-200 rounded-lg">Закрыть</button>
+      <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">Error</h3>
+      <p className="mb-4 text-center text-slate-500">Failed to save changes.</p>
+      <button onClick={() => setModalActive({ open: false })} className="px-6 py-2 bg-slate-200 rounded-lg">Close</button>
     </div>
   );
 
   if (redirect) return <Navigate to='/admin/edit-cards' />;
 
   if (modalActive.loading && !modalActive.open) {
-    return <div className="w-full max-w-[1600px] mx-auto"><PageHeader title="Загрузка..." />{renderSpinner()}</div>;
+    return <div className="w-full max-w-[1600px] mx-auto"><PageHeader title="Loading..." />{renderSpinner()}</div>;
   }
 
   return (
     <div className="w-full max-w-[1600px] mx-auto">
       <PageHeader
-        title="Редактирование"
-        description={`Статья: "${articleMeta.name}"`}
+        title="Edit Article"
+        description={`Article: "${articleMeta.name}"`}
       >
         <div className="flex gap-3">
           <button
             onClick={handlePreview}
             className="px-4 py-2 bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 dark:bg-slate-800 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-700 rounded-lg font-bold text-sm transition-colors"
           >
-            Предпросмотр
+            Preview
           </button>
 
           <button
             onClick={(e) => sendEditArticle(e, false)}
             className="px-4 py-2 bg-slate-200 hover:bg-slate-300 text-slate-700 dark:bg-slate-700 dark:text-slate-200 rounded-lg font-bold text-sm transition-colors"
           >
-            Сохранить черновик
+            Save Draft
           </button>
           <button
             onClick={(e) => sendEditArticle(e, true)}
             className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-bold text-sm shadow-sm flex items-center gap-2 transition-colors"
           >
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-4 h-4"><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
-            Опубликовать
+            Publish
           </button>
         </div>
       </PageHeader>

@@ -6,9 +6,9 @@ import { fetchForAllCards } from '../../store/asyncAction/cardsAdmin';
 import PageHeader from "../../components/PageHeader";
 
 const CATEGORIES = [
-  { id: 'programming', title: 'Программирование', color: 'bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400' },
-  { id: 'projects', title: 'Пет-проекты', color: 'bg-purple-100 text-purple-600 dark:bg-purple-900/30 dark:text-purple-400' },
-  { id: 'modeling', title: '3D Моделирование', color: 'bg-orange-100 text-orange-600 dark:bg-orange-900/30 dark:text-orange-400' },
+  { id: 'programming', title: 'Programming', color: 'bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400' },
+  { id: 'projects', title: 'Pet Projects', color: 'bg-purple-100 text-purple-600 dark:bg-purple-900/30 dark:text-purple-400' },
+  { id: 'modeling', title: '3D Modeling', color: 'bg-orange-100 text-orange-600 dark:bg-orange-900/30 dark:text-orange-400' },
 ];
 
 const AdminEdit = () => {
@@ -21,7 +21,7 @@ const AdminEdit = () => {
   }, [dispatch]);
 
   if (!token) {
-    alert('У вас нет доступа, чтобы создавать/редактировать статьи.')
+    alert('You do not have permission to create or edit articles.')
     return <Navigate to='/' />
   }
 
@@ -78,7 +78,7 @@ const AdminEdit = () => {
               </p>
 
               <div className="pt-3 border-t border-slate-100 dark:border-slate-700 mt-auto">
-                <span className="text-xs font-medium text-slate-400 uppercase">Редактировать</span>
+                <span className="text-xs font-medium text-slate-400 uppercase">Edit</span>
               </div>
             </Link>
           ))}
@@ -90,8 +90,8 @@ const AdminEdit = () => {
   return (
     <div className="w-full max-w-[1600px] mx-auto">
       <PageHeader
-        title="Редактирование"
-        description="Выберите статью из списка ниже, чтобы внести изменения."
+        title="Edit Articles"
+        description="Select an article from the list below to make changes."
       />
 
       <div className="pb-10">
@@ -101,7 +101,7 @@ const AdminEdit = () => {
           </>
         ) : (
           <div className="text-center py-20 text-slate-500 dark:text-slate-400">
-            <p>Загрузка списка статей или список пуст...</p>
+            <p>Loading articles or the list is empty...</p>
           </div>
         )}
       </div>

@@ -20,8 +20,8 @@ const AdminDrafts = () => {
   return (
     <div className="w-full max-w-[1600px] mx-auto">
       <PageHeader
-        title="Черновики"
-        description="Неопубликованные материалы. Нажмите, чтобы продолжить работу."
+        title="Drafts"
+        description="Unpublished articles. Click to continue editing."
       />
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pb-10">
@@ -44,12 +44,12 @@ const AdminDrafts = () => {
               {card.description}
             </p>
             <div className="mt-4 text-blue-600 font-medium text-sm flex items-center gap-1">
-              Продолжить редактирование &rarr;
+              Continue editing &rarr;
             </div>
           </Link>
         )) : (
           <div className="col-span-full text-center py-20 text-slate-500">
-            Нет незавершенных черновиков.
+            No unfinished drafts.
           </div>
         )}
       </div>

@@ -17,7 +17,7 @@ const InputFileCard = ({ setData, errors }) => {
         name="image"
         id="image"
       />
-      {errors.file === 'no-image' ? <div className="text-rose-500">добавьте картинку на предпросмотр</div> : null}
+      {errors.file === 'no-image' ? <div className="text-rose-500">please add a preview image</div> : null}
     </div >
   )
 };

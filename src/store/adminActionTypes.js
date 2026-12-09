@@ -1,9 +1,9 @@
-// для карточки
+// for card
 export const STATUS_CREATING_CARD = 'STATUS_CREATING_CARD'; // +
 export const SET_RESPONCE_ID = 'SET_RESPONCE_ID'; // +
 // ////////////////////////////////////////////
 
-// для статьи
+// for article
 export const CHANGE_STATUS_CREATING_ARTICLE = 'CHANGE_STATUS_CREATING_ARTICLE'; // +
 export const RESET_COMPONENT_TO_ARTICLE = 'RESET_COMPONENT_TO_ARTICLE'; // +
 export const RESET_PREVIEW_CONTENT_AN_ARTICLE = 'RESET_PREVIEW_CONTENT_AN_ARTICLE'; // +
@@ -23,6 +23,6 @@ export const STATUS_CLICK_PANEL_TAGS = 'STATUS_CLICK_PANEL_TAGS';
 export const AFTER_ADDED_TO_REVIEW_CONTENT_ARTICLE = 'AFTER_ADDED_TO_REVIEW_CONTENT_ARTICLE';
 export const SET_CONTENT = 'SET_CONTENT';
 
-//для просмотра всех карт и статьи
+// for viewing all cards and articles
 export const GET_ALL_CARDS = 'GET_ALL_CARDS';
 export const GET_ALL_ARTICLES = 'GET_ALL_ARTICLES';

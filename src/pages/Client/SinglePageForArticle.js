@@ -33,7 +33,7 @@ const SidebarArticleCard = ({ article }) => {
           {article.name}
         </h4>
         <div className="flex items-center gap-2 text-[10px] text-slate-400">
-          <span>Читать далее →</span>
+          <span>Read more →</span>
         </div>
       </div>
     </Link>
@@ -101,7 +101,7 @@ const SinglePageForArticle = () => {
     else if (article && article.name) {
       document.title = article.name;
     } else {
-      document.title = 'Мой блог';
+      document.title = 'My Blog';
     }
   }, [titleFromCard, article]);
 
@@ -126,7 +126,7 @@ const SinglePageForArticle = () => {
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-4 h-4">
                       <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
                     </svg>
-                    Назад к списку
+                    Back to list
                   </button>
                 </nav>
                 <div className="prose prose-slate md:prose-lg dark:prose-invert max-w-none prose-img:rounded-xl prose-headings:font-bold break-words prose-a:text-blue-600 mouse:prose-a:text-blue-500">
@@ -140,7 +140,7 @@ const SinglePageForArticle = () => {
             <div className="bg-white dark:bg-slate-800 rounded-2xl p-5 md:p-6 border border-slate-100 dark:border-slate-700 shadow-sm sticky top-4">
               <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-4 md:mb-6 flex items-center gap-2">
                 <span className="w-1 h-6 bg-blue-600 rounded-full"></span>
-                Интересное в разделе
+                More in this section
               </h3>
 
               <div className="flex flex-col gap-2">
@@ -156,7 +156,7 @@ const SinglePageForArticle = () => {
                   ))
                 ) : (
                   <p className="text-sm text-slate-400 dark:text-slate-500 py-2">
-                    Других статей в этом разделе пока нет
+                    No other articles in this section yet
                   </p>
                 )}
               </div>
@@ -172,9 +172,9 @@ const SinglePageForArticle = () => {
         ) : (
           <Modal>
             <div className="p-6 text-center">
-              <h3 className="text-xl font-bold mb-2 text-slate-900 dark:text-white">Ошибка загрузки</h3>
-              <p className="text-slate-500 mb-6">Не удалось открыть статью.</p>
-              <button onClick={() => navigate(`/${currentSection}`)} className="w-full py-2 bg-blue-600 text-white rounded-lg mouse:bg-blue-700">Вернуться в раздел</button>
+              <h3 className="text-xl font-bold mb-2 text-slate-900 dark:text-white">Loading Error</h3>
+              <p className="text-slate-500 mb-6">Failed to open the article.</p>
+              <button onClick={() => navigate(`/${currentSection}`)} className="w-full py-2 bg-blue-600 text-white rounded-lg mouse:bg-blue-700">Return to section</button>
             </div>
           </Modal>
         )

@@ -80,7 +80,7 @@ const Header = () => {
             mouse:bg-slate-100/50 dark:mouse:bg-slate-800/50 cursor-pointer group
           `}
           onClick={handleGoBack}
-          title="Назад"
+          title="Back"
         >
           <ArrowIcon
             className="w-8 h-8 text-slate-700 dark:text-white opacity-60 group-mouse:opacity-100 group-mouse:-translate-x-1 transition-all duration-300"

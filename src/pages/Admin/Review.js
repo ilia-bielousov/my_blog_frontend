@@ -18,7 +18,7 @@ const Review = () => {
         setLoading(false);
       })
       .catch(err => {
-        console.error("Ошибка загрузки превью", err);
+        console.error("Preview load error", err);
         setLoading(false);
       });
   }, [id]);
@@ -37,7 +37,7 @@ const Review = () => {
   if (!previewData) {
     return (
       <div className="flex justify-center items-center h-screen text-xl text-slate-500">
-        Нет данных для предпросмотра
+        No preview data available
       </div>
     );
   }
@@ -55,7 +55,7 @@ const Review = () => {
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-4 h-4">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
                 </svg>
-                Закрыть предпросмотр
+                Close preview
               </button>
 
               <span className="px-3 py-1 bg-yellow-100 text-yellow-800 text-xs font-bold rounded-full uppercase tracking-wider">
@@ -72,7 +72,7 @@ const Review = () => {
             <div className="bg-white dark:bg-slate-800 rounded-2xl p-6 border border-slate-100 dark:border-slate-700 shadow-sm sticky top-4">
               <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-2">
                 <span className="w-1 h-6 bg-slate-300 rounded-full"></span>
-                Сайдбар (Пример)
+                Sidebar (Example)
               </h3>
 
               <div className="flex flex-col gap-4">

@@ -6,9 +6,9 @@ import { fetchForAllCards } from '../../store/asyncAction/cardsAdmin';
 import PageHeader from "../../components/PageHeader";
 
 const CATEGORIES = [
-  { id: 'programming', title: 'Программирование', color: 'bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400' },
-  { id: 'projects', title: 'Пет-проекты', color: 'bg-purple-100 text-purple-600 dark:bg-purple-900/30 dark:text-purple-400' },
-  { id: 'modeling', title: '3D Моделирование', color: 'bg-orange-100 text-orange-600 dark:bg-orange-900/30 dark:text-orange-400' },
+  { id: 'programming', title: 'Programming', color: 'bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400' },
+  { id: 'projects', title: 'Pet Projects', color: 'bg-purple-100 text-purple-600 dark:bg-purple-900/30 dark:text-purple-400' },
+  { id: 'modeling', title: '3D Modeling', color: 'bg-orange-100 text-orange-600 dark:bg-orange-900/30 dark:text-orange-400' },
 ];
 
 const AdminEditCards = () => {
@@ -64,11 +64,11 @@ const AdminEditCards = () => {
   return (
     <div className="w-full max-w-[1600px] mx-auto">
       <PageHeader
-        title="Управление карточками"
-        description="Редактирование названий, описаний и обложек для ленты блога."
+        title="Card Management"
+        description="Edit titles, descriptions, and cover images for the blog feed."
       />
       <div className="pb-10">
-        {allCards.length > 0 ? CATEGORIES.map(cat => renderCategorySection(cat)) : <div className="text-center py-20 text-slate-500">Загрузка...</div>}
+        {allCards.length > 0 ? CATEGORIES.map(cat => renderCategorySection(cat)) : <div className="text-center py-20 text-slate-500">Loading...</div>}
       </div>
     </div>
   );

@@ -40,7 +40,7 @@ const AdminLayout = () => {
         <header className="flex justify-between items-center p-6 sticky top-0 z-20 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-sm">
           <button
             onClick={toggleTheme}
-            title={isDark ? "Включить светлую тему" : "Включить темную тему"}
+            title={isDark ? "Switch to light theme" : "Switch to dark theme"}
             className="p-2.5 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700 transition-all shadow-sm group"
           >
             {isDark ? (
